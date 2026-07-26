@@ -1,16 +1,25 @@
-## Hi there 👋
+# WARCZYPies
 
-<!--
-**WarczyPies/WarczyPies** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+WARCZYPies is a modular network observation platform. It is designed to simplify packet capture, baseline creation and future network monitoring while remaining lightweight, extensible and suitable for education and practical deployments.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚧 **Project Status: Active Development**
+
+WARCZYPies is currently under active development and testing.
+
+The project architecture is still evolving. Modules, configuration files and interfaces may change before the first stable release.
+
+The repository is updated as individual modules are completed and tested.
+
+---
+
+## Current phase
+
+✔ Architecture design
+
+✔ Module development
+
+✔ Functional testing
+
+✖ First stable release not available yet
